@@ -3,7 +3,222 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>xenonow</title>
+  <title>Xeno — The Key-Less Roblox Executor</title>
+  <meta name="description" content="Xeno is a free, keyless external executor for Roblox. Run scripts on multiple clients at once from one fast, lightweight interface.">
+  <meta name="theme-color" content="#060608">
+  <meta property="og:title" content="Xeno — The Key-Less Roblox Executor">
+  <meta property="og:description" content="Free, keyless, lightning-fast. Run scripts on multiple Roblox clients from one interface.">
+  <meta property="og:image" content="https://xenonow.github.io/assets/xeno-icon.png">
+  <link rel="icon" type="image/png" href="assets/xeno-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body></body>
+<body>
+  <div class="bg-layer" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Xeno home">
+        <img src="assets/xeno-mark.png" alt="" width="34" height="34">
+        <span class="brand-word">XENO</span>
+        <span class="brand-tag">executor</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#features">Features</a>
+        <a href="#performance">Performance</a>
+        <a href="#download">Download</a>
+        <a class="nav-cta ghost" href="https://discord.gg/xe-no" target="_blank" rel="noopener">Discord</a>
+      </nav>
+      <a class="btn btn-primary nav-download" href="https://www.xeno.now/download" target="_blank" rel="noopener">Download</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="pill"><span class="dot"></span> v1.3.65 — latest release</span>
+          <h1>Execution,<br><span class="chrome">made simple.</span></h1>
+          <p class="lead">Xeno is a free, keyless external executor for Roblox. Run scripts on multiple clients at once from one fast, lightweight interface.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary lg" href="https://www.xeno.now/download" target="_blank" rel="noopener">
+              Download Xeno
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost lg" href="https://www.xeno.now/executor" target="_blank" rel="noopener">Open web executor</a>
+          </div>
+          <ul class="trust">
+            <li>Keyless</li>
+            <li>100% free</li>
+            <li>Windows</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="glow" aria-hidden="true"></div>
+          <figure class="shot">
+            <img src="assets/Xeno-V1.3.0aBETA.png" alt="Xeno executor interface with script tabs, editor, and Execute controls" loading="eager">
+          </figure>
+          <div class="float-chip chip-speed"><span>Execution</span><strong>Instant</strong></div>
+          <div class="float-chip chip-online"><span class="live"></span><strong>573,917</strong><span>online</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats container reveal" aria-label="Xeno by the numbers">
+      <div class="stat"><strong data-count="3097326" data-format="compact">3.09M</strong><span>Discord members</span></div>
+      <div class="stat"><strong data-count="573917" data-format="comma">573,917</strong><span>Online now</span></div>
+      <div class="stat"><strong>100%</strong><span>Free forever</span></div>
+      <div class="stat"><strong>0</strong><span>Keys required</span></div>
+    </section>
+
+    <section class="section container" id="features">
+      <div class="section-head reveal">
+        <span class="eyebrow">What Xeno offers</span>
+        <h2>Everything you need.<br><span class="muted">Nothing you don't.</span></h2>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M18 12l3 3-3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>External execution</h3>
+          <p>Execute scripts through Xeno's keyless interface. Attach and run without touching a single key.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 20h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Multi-attach</h3>
+          <p>Attach to multiple Roblox clients at once and drive them all from one window.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Lightning-fast</h3>
+          <p>Instant script execution and low-latency response, built from the ground up for stability.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>100% free &amp; keyless</h3>
+          <p>No keys, no payments, no restrictions. Xeno is completely free to use — every feature, every update.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3>Web executor</h3>
+          <p>Run scripts straight from the browser. No install, no setup — open it and go.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-ico">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7M21 4v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Always current</h3>
+          <p>Pre-updating offsets and fast support for the latest Roblox version, so you're never left behind.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="performance">
+      <div class="perf">
+        <div class="perf-copy reveal">
+          <span class="eyebrow">Performance</span>
+          <h2>Built for speed.<br><span class="chrome">Tuned for stability.</span></h2>
+          <p>Fast, stable script execution, built with performance in mind. Xeno keeps response times low and sessions reliable — even with several clients attached.</p>
+          <div class="meters">
+            <div class="meter"><div class="meter-top"><span>Execution speed</span><b>Instant</b></div><div class="bar"><i style="--v:100%"></i></div></div>
+            <div class="meter"><div class="meter-top"><span>Performance</span><b>Optimized</b></div><div class="bar"><i style="--v:94%"></i></div></div>
+            <div class="meter"><div class="meter-top"><span>Response time</span><b>Fast</b></div><div class="bar"><i style="--v:90%"></i></div></div>
+            <div class="meter"><div class="meter-top"><span>Reliability</span><b>Stable</b></div><div class="bar"><i style="--v:96%"></i></div></div>
+          </div>
+        </div>
+        <div class="perf-visual reveal" aria-hidden="true">
+          <div class="pipe">
+            <div class="pipe-node"><span class="pipe-dot"></span><b>Script</b><small>your code</small></div>
+            <div class="pipe-flow"><i></i></div>
+            <div class="pipe-node center"><img src="assets/xeno-mark.png" alt=""><b>Xeno</b><small>execute</small></div>
+            <div class="pipe-flow"><i></i></div>
+            <div class="pipe-node"><span class="pipe-dot green"></span><b>Roblox</b><small>in-game</small></div>
+          </div>
+          <div class="term">
+            <div class="term-bar"><span></span><span></span><span></span><em>xeno://console</em></div>
+            <pre><code><span class="c">-- attached 3 clients</span>
+<span class="k">for</span> _, client <span class="k">in</span> clients <span class="k">do</span>
+  client:execute(script)
+<span class="k">end</span>
+<span class="ok">✓ executed in 0.004s</span></code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="download">
+      <div class="download-card reveal">
+        <div class="download-main">
+          <span class="pill"><span class="dot"></span> Latest release</span>
+          <h2>Get <span class="chrome">Xeno</span> v1.3.65</h2>
+          <p>Free and keyless. Download the latest build, or open the web executor and start right away.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary lg" href="https://www.xeno.now/download" target="_blank" rel="noopener">Download now</a>
+            <a class="btn btn-ghost lg" href="https://www.xeno.now/executor" target="_blank" rel="noopener">Web executor</a>
+          </div>
+          <p class="req">Requires the <strong>Visual C++ Redistributable</strong> and <strong>.NET 8</strong>.</p>
+        </div>
+        <aside class="changelog">
+          <h3>Latest updates</h3>
+          <ol>
+            <li>Updated to v1.3.65</li>
+            <li>Support for latest Roblox version</li>
+            <li>Runtime performance &amp; stability improvements</li>
+            <li>Optimized pre-updating &amp; offsets endpoint</li>
+            <li>Improved client handling and caching</li>
+            <li>More checks and error handling</li>
+            <li>Improved instance management</li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="community reveal">
+        <div class="community-copy">
+          <span class="eyebrow">Community</span>
+          <h2>Join the Xeno Discord</h2>
+          <p>A growing community of users who trust and use Xeno daily. Get support, share scripts, and catch releases first.</p>
+          <a class="btn btn-primary" href="https://discord.gg/xe-no" target="_blank" rel="noopener">Join Discord</a>
+        </div>
+        <div class="community-stats">
+          <div class="cstat"><strong data-count="3097326" data-format="compact">3.09M</strong><span>members</span></div>
+          <div class="cstat"><strong data-count="573917" data-format="comma">573,917</strong><span>online now</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/xeno-mark.png" alt="" width="28" height="28">
+        <span class="brand-word small">XENO</span>
+      </div>
+      <nav class="footer-links">
+        <a href="https://www.xeno.now/" target="_blank" rel="noopener">Official site</a>
+        <a href="https://www.xeno.now/download" target="_blank" rel="noopener">Download</a>
+        <a href="https://discord.gg/xe-no" target="_blank" rel="noopener">Discord</a>
+      </nav>
+      <p class="disclaimer">Unofficial fan page. Xeno and its branding belong to their respective owners. Not affiliated with Roblox Corporation.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
 </html>
